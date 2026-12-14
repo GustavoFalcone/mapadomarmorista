@@ -1,44 +1,44 @@
 export const offerConfig = {
-  name: "Atlas Visual do Pizzaiolo",
+  name: "Mapa do Marmorista",
   basicPrice: "R$ 10,00",
   completePrice: "R$ 27,90",
   completeAnchor: "DE R$ 97,00",
   upgradePrice: "R$ 17,90",
   bonusTotal: "R$ 87,00",
-  basicCheckout: "https://ggcheckout.app/checkout/v5/uj4fVpirOekIbwYhmGugkl",
-  completeCheckout: "https://ggcheckout.app/checkout/v5/hvM6EZ5zF4TrU7J418GGrI",
-  upgradeCheckout: "https://ggcheckout.app/checkout/v5/xXeFtgBwKld9HU7WKYyRc5",
+  basicCheckout: "https://ggcheckout.app/checkout/v5/baN23mv3LtdDKxNchcOb6o",
+  completeCheckout: "https://ggcheckout.app/checkout/v5/nUD8bOQi4RV32SDaOeKfkq",
+  upgradeCheckout: "https://ggcheckout.app/checkout/v5/6MJDhWHbdch4kMWHGYqtjh",
   countdownMinutes: 30,
-  countdownStorageKey: "atlas-pizzaiolo:offer-start:v1"
+  countdownStorageKey: "mapa-do-marmorista:offer-start:v1"
 };
 export const audiences = [
-  { image: "/assets/generated/pizzaiolo-iniciante.webp", title: "Pizzaiolo iniciante ou auxiliar", text: "Para quem está começando ou estudando sobre pizzas e ainda se confunde com ingredientes, sabores e montagens." },
-  { image: "/assets/generated/pizzaiolo-profissional.webp", title: "Quem já trabalha em Pizzarias", text: "Para quem precisa consultar rapidamente um sabor, conferir os componentes e não depender somente da memória no meio da produção." },
-  { image: "/assets/generated/dono-gerente.webp", title: "Dono ou gerente de pizzaria", text: "Para quem quer usar o material como apoio visual para organizar referências de montagem e facilitar o treinamento de quem está entrando na equipe." },
-  { image: "/assets/generated/empreendedor.webp", title: "Quem vende pizza em casa ou está começando um delivery (Empreendedores)", text: "Para empreendedores terem uma base visual de diferentes sabores para ampliar seu repertório sem precisar improvisar cada montagem do zero." }
+  { image: "/assets/generated/aprendiz.webp", title: "Quem está começando na marmoraria", text: "Aprenda os principais processos da profissão, conheça as ferramentas e entenda como cada peça é produzida, da chapa bruta ao acabamento final." },
+  { image: "/assets/generated/marmorista.webp", title: "Marmoristas que já atuam na área", text: "Tenha onde consultar técnicas, conferir detalhes e aprender diferentes formas de executar os serviços que fazem parte da sua rotina." },
+  { image: "/assets/generated/instalador.webp", title: "Medidores e instaladores", text: "Consulte medidas, recortes, encaixes, apoios e detalhes de instalação para identificar possíveis erros antes que eles virem retrabalho." },
+  { image: "/assets/generated/gestora.webp", title: "Donos de marmorarias", text: "Tenha um material de apoio para orientar sua equipe, organizar a produção e melhorar a comunicação entre quem mede, fabrica e instala." }
 ];
 export const bonuses = [
-  { image: "/assets/bonus/bonus-01.webp", title: "Manual Visual de Pré-Preparo dos Ingredientes", summaryTitle: "MANUAL VISUAL DE PRÉ-PREPARO DOS INGREDIENTES", shortTitle: "Manual Visual de Pré-Preparo", text: "Um material ilustrado para consultar cortes, organização e pré-preparo de ingredientes usados na montagem.", summary: "Veja como organizar e preparar diferentes ingredientes antes da montagem de forma muito mais visual.", value: "R$ 27,00", icon: "prep" },
-  { image: "/assets/bonus/bonus-02.webp", title: "Guia Visual de Porcionamento e Distribuição", summaryTitle: "GUIA VISUAL DE PORCIONAMENTO E DISTRIBUIÇÃO", shortTitle: "Guia Visual de Porcionamento e Distribuição", text: "Veja exemplos visuais de distribuição para evitar concentração excessiva e compreender melhor a área de cobertura da pizza.", summary: "Referências visuais para entender melhor como distribuir os ingredientes pela área útil da pizza.", value: "R$ 23,00", icon: "sectors" },
-  { image: "/assets/bonus/bonus-03.webp", title: "+30 Desafios Visuais do Pizzaiolo", summaryTitle: "+30 DESAFIOS VISUAIS DO PIZZAIOLO", shortTitle: "+30 Desafios Visuais do Pizzaiolo", text: "Desafios ilustrados para testar seu olhar, identificar problemas e praticar a leitura visual de diferentes montagens.", summary: "Exercícios ilustrados para testar seu olhar e treinar a identificação de problemas de montagem e distribuição.", value: "R$ 17,00", icon: "eye" },
-  { image: "/assets/bonus/bonus-04.webp", title: "Certificado de Conclusão", summaryTitle: "CERTIFICADO DE CONCLUSÃO", shortTitle: "Certificado de Conclusão", text: "Certificado digital para registrar a conclusão do material.", summary: "Um certificado digital de conclusão do material para registrar que você finalizou o conteúdo.", value: "R$ 20,00", icon: "certificate" }
+  { image: "/assets/bonus/bonus-01.webp", title: "+30 Modelos de Bancadas e Cubas", summaryTitle: "+30 Modelos de Bancadas e Cubas", shortTitle: "+30 Modelos de Bancadas e Cubas", text: "Tenha um catálogo visual com diferentes estilos de bancadas, ilhas gourmet, cubas esculpidas e lavatórios. Use as referências para desenvolver novas ideias, conhecer possibilidades de acabamento e ajudar seus clientes na escolha de um modelo.", summary: "Um catálogo ilustrado com diferentes modelos de bancadas, ilhas, lavatórios e cubas para consultar e apresentar aos clientes.", value: "R$ 27,00", icon: "bancada" },
+  { image: "/assets/bonus/bonus-02.webp", title: "Fichas de Medição do Marmorista", summaryTitle: "Fichas de Medição do Marmorista", shortTitle: "Fichas de Medição do Marmorista", text: "Chega de espalhar medidas e observações em pedaços de papel. Utilize fichas ilustradas para registrar dimensões, posições de cubas, recortes, bordas e outros detalhes importantes de cada serviço.", summary: "Fichas ilustradas para registrar medidas, recortes, acabamentos e detalhes de cada projeto durante as visitas às obras.", value: "R$ 23,00", icon: "trena" },
+  { image: "/assets/bonus/bonus-03.webp", title: "Manual de Cuidados com Pedras", summaryTitle: "Manual de Cuidados com Pedras", shortTitle: "Manual de Cuidados com Pedras", text: "Saiba como orientar seus clientes sobre a limpeza e conservação de mármores, granitos e outras superfícies. Um material ilustrado que ajuda a esclarecer dúvidas e prevenir danos causados pelo uso de produtos inadequados.", summary: "Orientações ilustradas de limpeza, conservação e prevenção de danos que você também poderá compartilhar com seus clientes.", value: "R$ 17,00", icon: "cuidados" },
+  { image: "/assets/bonus/bonus-04.webp", title: "Certificado de Conclusão", summaryTitle: "Certificado de Conclusão", shortTitle: "Certificado de Conclusão", text: "Ao concluir o conteúdo do Mapa do Marmorista, você poderá preencher seu certificado digital, guardar uma cópia ou imprimi-lo como registro do seu aprendizado.", summary: "Um certificado digital para registrar a conclusão do material e o seu aprendizado.", value: "R$ 20,00", icon: "certificate" }
 ];
 export const benefits = [
-  { title: "Pare de depender só da memória", text: "Quando surgir dúvida sobre um sabor, abra o mapa e confira os componentes visualmente.", icon: "memory" },
-  { title: "Entenda a estrutura da montagem", text: "Veja a pizza pronta, a anatomia em camadas e uma sequência visual de referência na mesma página.", icon: "layers" },
-  { title: "Visualize pizzas divididas com mais clareza", text: "Consulte referências de meio a meio, 3 sabores e 4 sabores sem se perder entre os setores.", icon: "sectors" },
-  { title: "Consulte do jeito que for mais prático", text: "Abra pelo celular durante a rotina ou imprima as páginas que quiser deixar por perto.", icon: "device" }
+  { title: "Confira antes de cortar", text: "Consulte os detalhes de medição, esquadro, recortes e encaixes antes de liberar uma peça para fabricação.", icon: "esquadro" },
+  { title: "Domine diferentes acabamentos", text: "Entenda as diferenças entre perfis de bordas, tipos de polimento e acabamentos para escolher a solução adequada para cada projeto.", icon: "bordas" },
+  { title: "Evite erros que custam caro", text: "Conheça as possíveis causas de trincas, lascas, manchas e falhas de instalação, além dos cuidados que ajudam a preveni-las.", icon: "inspecao" },
+  { title: "Consulte sempre que precisar", text: "Abra o material no celular durante um serviço ou imprima as páginas que deseja manter à disposição na marmoraria.", icon: "device" }
 ];
 export const faqs = [
-  ["O que é o Atlas Visual do Pizzaiolo?", "É um material digital com +100 Mapas de Montagem de Pizzas. Cada mapa apresenta a pizza visualmente para facilitar a consulta dos componentes, da anatomia e da estrutura de montagem."],
-  ["Serve para quem está começando?", "Sim. O material foi pensado justamente para ser fácil de consultar, inclusive por pizzaiolos iniciantes, auxiliares e pessoas que ainda estão ganhando experiência na bancada."],
-  ["Já trabalho como pizzaiolo. Ainda pode me ajudar?", "Sim. Você pode usar o Atlas como referência rápida quando quiser conferir um sabor, uma composição ou uma pizza dividida sem depender apenas da memória."],
-  ["É um curso em vídeo?", "Não. O Atlas é um material visual e digital de consulta. A proposta é abrir, localizar a pizza e entender a montagem sem precisar assistir a aulas longas."],
-  ["Como vou receber o material?", "O material é digital. Após a confirmação da compra, o acesso é liberado conforme o processo da plataforma utilizada no checkout."],
-  ["Posso usar pelo celular?", "Sim. O material foi pensado para consulta digital e pode ser aberto pelo celular. Você também poderá imprimir páginas quando isso for mais prático para sua rotina."],
-  ["Preciso seguir todas as montagens exatamente iguais?", "Não. O Atlas funciona como referência visual. Cada pizzaria pode possuir seu próprio padrão de massa, porcionamento, ingredientes e montagem, então o conteúdo pode ser adaptado à realidade da operação."],
-  ["O certificado me torna um pizzaiolo profissional?", "Não. O certificado registra a conclusão do material e não substitui formação profissional, certificação reconhecida ou exigências específicas da profissão."],
-  ["Qual a diferença entre o Plano Básico e o Completo?", "O Plano Básico libera o Atlas principal com os +100 Mapas de Montagem. O Plano Completo inclui o Atlas e também os quatro bônus da oferta."]
+  ["O que é o Mapa do Marmorista?", "É um material digital ilustrado que reúne mais de 100 técnicas relacionadas à marmoraria, incluindo medição, escolha de pedras, cortes, recortes, acabamentos, fabricação, instalação e conservação."],
+  ["Preciso ter experiência em marmoraria?", "Não. O conteúdo foi organizado tanto para quem está começando quanto para profissionais que já atuam na área e desejam consultar ou aperfeiçoar seus conhecimentos."],
+  ["Quais materiais são abordados?", "O conteúdo apresenta mármore, granito, quartzito, travertino, quartzo industrializado, porcelanato, superfícies sinterizadas e outros materiais utilizados no setor."],
+  ["O material é em vídeo ou PDF?", "O material é disponibilizado em PDF, com páginas ilustradas, desenhos técnicos, comparações, explicações e exemplos de aplicação. Não é necessário assistir a aulas em vídeo."],
+  ["Como recebo o material após a compra?", "Após a confirmação do pagamento, você receberá as instruções de acesso ao material digital pelo e-mail informado durante a compra."],
+  ["Posso acessar pelo celular ou imprimir?", "Sim! Você pode consultar o PDF pelo celular, tablet ou computador, além de imprimir as páginas que desejar para utilizar no trabalho ou durante seus estudos."],
+  ["O material apresenta medidas e orientações de fabricação?", "Sim. Você encontrará exemplos de medição, recortes, acabamentos e instalações, com orientações que ajudam a compreender os processos. As especificações devem ser conferidas conforme o material, o projeto e as recomendações dos fabricantes."],
+  ["Vou receber um certificado?", "O Certificado de Conclusão está incluído no Plano Completo e poderá ser preenchido após a conclusão do material. Trata-se de um certificado educacional, não de uma habilitação profissional."],
+  ["Qual é a diferença entre o Plano Básico e o Completo?", "O Plano Básico inclui o Mapa do Marmorista. Já o Plano Completo inclui o material principal e os quatro bônus exclusivos: catálogo de modelos, fichas de medição, manual de cuidados com pedras e certificado de conclusão."]
 ];
 export function checkoutWithParams(checkout, search = "") {
   if (!checkout || checkout.includes("{{")) return null;

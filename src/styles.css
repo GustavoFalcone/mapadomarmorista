@@ -33,7 +33,7 @@
   color: #242424;
   background: #FFF9F2;
   font-synthesis: none;
-  --red:#C5241A;
+  --petrol:#16465A;
   --gold:#D99A37;
   --ink:#242424;
   --paper:#FFF9F2;
@@ -121,7 +121,7 @@ p {
   line-height: 1.6;
   font-weight: 700;
   letter-spacing: .12em;
-  color: var(--red);
+  color: var(--petrol);
   margin-bottom: 16px;
 }
 .atlasIcon {
@@ -140,7 +140,7 @@ p {
   justify-content: center;
   gap: 4px;
   flex-direction: column;
-  background: var(--red);
+  background: var(--petrol);
   color: white;
   padding: 9px 12px;
   box-shadow: 0 2px 8px #24242412;
@@ -184,7 +184,7 @@ main {
   display: block;
 }
 .hero h1 span:first-child {
-  color: var(--red);
+  color: var(--petrol);
 }
 .heroSubtitle {
   font-size: 14px;
@@ -250,7 +250,7 @@ main {
   align-items: center;
   gap: 10px;
   padding: 19px 14px;
-  background: var(--red);
+  background: var(--petrol);
   color: white;
   font-size: 13px;
   line-height: 1.5;
@@ -261,7 +261,7 @@ main {
   max-width: 520px;
   min-height: 60px;
   margin-inline: auto;
-  box-shadow: 0 4px 0 #9b1e17, 0 9px 22px #C5241A16;
+  box-shadow: 0 4px 0 #103747, 0 9px 22px #16465A16;
   transition: background .2s, transform .2s;
 }
 .cta .atlasIcon {
@@ -270,7 +270,7 @@ main {
   color: white;
 }
 .cta:hover:not(:disabled) {
-  background: #ac2017;
+  background: #123B4C;
   transform: translateY(-1px);
 }
 .cta:active:not(:disabled) {
@@ -320,11 +320,11 @@ main {
 }
 .featured {
   border-color: var(--gold);
-  box-shadow: inset 4px 0 0 var(--red), 0 8px 28px #24242406;
+  box-shadow: inset 4px 0 0 var(--petrol), 0 8px 28px #24242406;
   background: #fff4e5;
 }
 .featured h3 {
-  color: var(--red);
+  color: var(--petrol);
 }
 .demo {
   max-width: 1320px;
@@ -479,7 +479,7 @@ main {
   font-weight: 800;
   font-size: 21px;
   letter-spacing: -.07em;
-  color: var(--red);
+  color: var(--petrol);
 }
 .benefitVisual .atlasIcon {
   width: 72px;
@@ -626,13 +626,13 @@ main {
 }
 .plans h2 em {
   font-style: normal;
-  color: var(--red);
+  color: var(--petrol);
 }
 .offerNotice {
   font-size: 9px;
   font-weight: 600;
   letter-spacing: .07em;
-  color: var(--red);
+  color: var(--petrol);
 }
 .tileTimer {
   display: flex;
@@ -652,18 +652,18 @@ main {
   font-weight: 700;
   border-radius: 6px;
   color: white;
-  background: linear-gradient(#c5241a 49%, #a92018 50%);
-  box-shadow: 0 3px 0 #831b16;
+  background: linear-gradient(var(--petrol) 49%, #133C4D 50%);
+  box-shadow: 0 3px 0 #0E2F3D;
 }
 .digit:after {
   content: "";
   position: absolute;
   inset: 50% 0 auto;
   height: 1px;
-  background: #6f181666;
+  background: #0C293566;
 }
 .colon {
-  color: var(--red);
+  color: var(--petrol);
   font-size: 30px;
   font-weight: 700;
 }
@@ -733,7 +733,7 @@ main {
   color: #716b65;
 }
 .excluded li > span:first-child {
-  color: #af5046;
+  color: #457182;
 }
 .excluded li > span:last-child {
   text-decoration: line-through;
@@ -770,7 +770,7 @@ main {
   background: none;
   font-size: 11px;
   font-weight: 600;
-  color: var(--red);
+  color: var(--petrol);
   padding: 22px 4px 0;
   width: 100%;
 }
@@ -780,15 +780,15 @@ main {
   margin-top: 5px;
 }
 .upgradeHint .atlasIcon {
-  color: var(--red);
+  color: var(--petrol);
   width: 24px;
   height: 24px;
   transform: rotate(90deg);
 }
 .complete {
-  border: 2px solid var(--red);
+  border: 2px solid var(--petrol);
   padding-top: 42px;
-  box-shadow: 0 12px 35px #C5241A0b;
+  box-shadow: 0 12px 35px #16465A0b;
 }
 .popular {
   position: absolute;
@@ -796,7 +796,7 @@ main {
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
-  background: var(--red);
+  background: var(--petrol);
   color: white;
   font-size: 11px;
   font-weight: 700;
@@ -815,7 +815,7 @@ main {
   margin-top: 8px;
 }
 .complete .price {
-  color: var(--red);
+  color: var(--petrol);
   margin-top: 4px;
 }
 .includedBonuses {
@@ -838,7 +838,7 @@ main {
 }
 .includedBonuses > del {
   font-size: 11px;
-  color: var(--red);
+  color: var(--petrol);
   display: block;
   margin: 8px 0 16px;
 }
@@ -902,7 +902,7 @@ main {
 }
 .faqList h3 span {
   flex-shrink: 0;
-  color: var(--red);
+  color: var(--petrol);
   font-size: 26px;
   font-weight: 400;
   transition: transform .3s;
@@ -1005,7 +1005,7 @@ footer p + p {
 }
 .upgrade .price {
   font-size: 38px;
-  color: var(--red);
+  color: var(--petrol);
 }
 .upgrade .cta {
   font-size: 11px;
